@@ -1,8 +1,8 @@
 spring:
   data:
     mongodb:
-      uri: ${MONGO_URI}
-      database: ecom_user
+      uri: ${MONGO_URI:mongodb://localhost:27017/}
+      database: userdb
   rabbitmq:
     host: localhost
     port: 5672

@@ -1,8 +1,8 @@
 spring:
   datasource:
     url: jdbc:postgresql://localhost:5432/order
-    username: ${DB_USER}
-    password: ${DB_PASSWORD}
+    username: ${DB_USER:embarkx}
+    password: ${DB_PASSWORD:embarkx}
   rabbitmq:
     host: localhost
     port: 5672
